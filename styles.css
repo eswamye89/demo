@@ -1,0 +1,132 @@
+:root {
+  --bg: #f5f6f1;
+  --card: #ffffff;
+  --text: #132126;
+  --muted: #4f5f66;
+  --accent: #0c7d62;
+  --accent-soft: #dff6ef;
+  --line: #d8e2de;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 15% 15%, #d8efe7 0%, transparent 45%),
+    radial-gradient(circle at 85% 10%, #e8efe0 0%, transparent 48%),
+    var(--bg);
+}
+
+.container {
+  width: min(1200px, 94vw);
+  margin: 2rem auto 3rem;
+}
+
+.hero {
+  background: linear-gradient(120deg, #0e5f4f, #157f64);
+  color: #f6fffc;
+  border-radius: 18px;
+  padding: 1.4rem 1.5rem;
+  box-shadow: 0 14px 30px rgb(10 35 29 / 20%);
+}
+
+.hero h1 {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.3rem, 2.4vw, 2rem);
+}
+
+.hero p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.controls {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.control {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.control span {
+  color: var(--muted);
+  font-weight: 700;
+}
+
+input,
+select {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.58rem 0.7rem;
+  font: inherit;
+  background: #fff;
+}
+
+.table-wrap {
+  margin-top: 1rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: auto;
+  box-shadow: 0 8px 20px rgb(0 0 0 / 6%);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 950px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.7rem;
+  vertical-align: top;
+  border-bottom: 1px solid #edf1ef;
+}
+
+th {
+  background: #f8fbfa;
+  font-size: 0.86rem;
+}
+
+.sort {
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-weight: 800;
+  color: inherit;
+  cursor: pointer;
+  padding: 0;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.18rem 0.5rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #045b46;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+a {
+  color: #0c5e9f;
+}
+
+@media (max-width: 900px) {
+  .controls {
+    grid-template-columns: 1fr;
+  }
+}

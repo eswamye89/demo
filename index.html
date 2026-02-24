@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LLM Benchmark Leaderboard Directory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>LLM Benchmark Leaderboard Directory</h1>
+      <p>Interactive table of coding and general LLM benchmark leaderboards.</p>
+    </header>
+
+    <section class="controls" aria-label="Table controls">
+      <label class="control">
+        <span>Search</span>
+        <input id="search" type="search" placeholder="Search name, focus, or notes" />
+      </label>
+
+      <label class="control">
+        <span>Category</span>
+        <select id="categoryFilter">
+          <option value="all">All categories</option>
+        </select>
+      </label>
+
+      <label class="control">
+        <span>Type</span>
+        <select id="typeFilter">
+          <option value="all">All types</option>
+          <option value="coding">Coding</option>
+          <option value="general">General</option>
+          <option value="aggregator">Aggregator</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="table-wrap" aria-label="Leaderboard table">
+      <table id="leaderboardTable">
+        <thead>
+          <tr>
+            <th><button class="sort" data-sort="name">Leaderboard</button></th>
+            <th><button class="sort" data-sort="type">Type</button></th>
+            <th><button class="sort" data-sort="category">Category</button></th>
+            <th>Description</th>
+            <th>Primary URL</th>
+            <th>Coding URL</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
